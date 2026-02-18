@@ -1,0 +1,21 @@
+# PyTorch (CUDA 11.8 build)
+--extra-index-url https://download.pytorch.org/whl/cu118
+
+torch==2.2.2+cu118
+torchvision
+torchaudio
+
+# PyTorch Geometric dependencies (compiled wheels)
+--find-links https://data.pyg.org/whl/torch-2.2.2+cu118.html
+
+torch-scatter
+torch-sparse
+torch-cluster
+torch-spline-conv
+
+# PyTorch Geometric
+torch-geometric
+
+# Other dependencies
+numpy==1.26.4
+setproctitle
